@@ -3,7 +3,7 @@
 argon2-cffi
 # Cifra en la base los secretos TOTP y las semillas de los códigos de recuperación (POL-AU-05).
 cryptography
-django>=5.2,<5.3
+django>=5.2.20,<5.3
 # Inicio de sesión, segundo factor TOTP con códigos de recuperación y reautenticación (fase 3).
 django-allauth[mfa]
 gunicorn
